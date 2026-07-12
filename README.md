@@ -53,6 +53,7 @@ Restaurant-Website/
 
 https://github.com/sanjayjadhav6508-sketch/Restaurant-website/blob/719fd2a952bea266613b95b2f6bb08fc037d7c9c/Screensho_html.jpg
 https://github.com/sanjayjadhav6508-sketch/Restaurant-website/blob/1423c51aab2377a9c98f4e83a59a530f96e92b63/Screenshot_html.jpg
+https://github.com/sanjayjadhav6508-sketch/Restaurant-website/blob/3ac6b361587e4895ee27c7c41790db1baa8fd73b/screenshot_htmleditor.jpg
 
 ---
 
