@@ -51,6 +51,7 @@ Restaurant-Website/
 
 ### Website Preview
 
+https://github.com/sanjayjadhav6508-sketch/Restaurant-website/blob/719fd2a952bea266613b95b2f6bb08fc037d7c9c/Screensho_html.jpg
 
 ---
 
