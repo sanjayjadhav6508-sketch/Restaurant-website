@@ -1,2 +1,77 @@
 # Restaurant-website
-Optional
+
+
+A modern and responsive Restaurant Website built using **HTML** and **CSS**. This project showcases a clean user interface for a restaurant with attractive design and easy navigation.
+
+---
+
+##  Features
+
+-  Home Page
+-  Food Menu
+-  Responsive Design
+-  Attractive UI
+-  Fast Loading
+-  Restaurant Images
+-  Contact Section
+
+---
+
+##  Technologies Used
+
+- HTML5
+- CSS3
+
+---
+
+##  Project Structure
+
+```
+Restaurant-Website/
+│── index.html
+│── style.css
+│── README.md
+│── Screenshot_html.jpg
+│── Screenshot_htmleditor.jpg
+│── Screenshot_htmleditor1.jpg
+```
+
+---
+
+##  How to Run
+
+1. Download or Clone the repository.
+2. Open the project folder.
+3. Double-click **index.html** or open it in your browser.
+4. Enjoy the Restaurant Website.
+
+---
+
+##  Screenshots
+
+### Website Preview
+
+
+---
+
+##  Future Improvements
+
+- Add JavaScript
+- Online Table Booking
+- Food Ordering System
+- Payment Gateway
+- Dark Mode
+
+---
+
+## Author
+
+**sanika sanjay Jadhav**
+
+GitHub: https://github.com/sanjayjadhav6508-sketch
+
+---
+
+##  Support
+
+If you like this project, don't forget to ⭐ Star this repository.
